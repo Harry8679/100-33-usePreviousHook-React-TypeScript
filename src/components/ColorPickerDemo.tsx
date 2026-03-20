@@ -103,7 +103,7 @@ export const ColorPickerDemo = () => {
         {previousColor && previousColor !== currentColor && (
           <button
             onClick={() => setCurrentColor(previousColor)}
-            className="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white rounded-lg font-bold transition-all shadow-lg"
+            className="w-full px-6 py-3 bg-linear-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white rounded-lg font-bold transition-all shadow-lg"
           >
             ↶ Revenir à la couleur précédente
           </button>
