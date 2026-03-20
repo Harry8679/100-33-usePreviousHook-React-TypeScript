@@ -16,7 +16,7 @@ export const AnimationDemo = () => {
 
       <div className="space-y-6">
         {/* Animated Display */}
-        <div className="p-8 bg-gradient-to-br from-purple-100 to-pink-100 dark:from-purple-900/20 dark:to-pink-900/20 rounded-xl">
+        <div className="p-8 bg-linear-to-br from-purple-100 to-pink-100 dark:from-purple-900/20 dark:to-pink-900/20 rounded-xl">
           <div className="text-center mb-6">
             <div className={`text-7xl font-bold transition-all duration-300 ${
               hasIncreased
