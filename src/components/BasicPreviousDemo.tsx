@@ -13,7 +13,7 @@ export const BasicPreviousDemo = () => {
 
       <div className="space-y-6">
         {/* Display */}
-        <div className="p-8 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl">
+        <div className="p-8 bg-linear-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl">
           <div className="grid grid-cols-2 gap-6">
             <div className="text-center">
               <div className="text-sm text-gray-600 dark:text-gray-400 mb-2">
