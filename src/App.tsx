@@ -1,12 +1,7 @@
-import './App.css'
+import { PreviousDemo } from './components/PreviousDemo';
 
 function App() {
-
-  return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
-  )
+  return <PreviousDemo />;
 }
 
-export default App
+export default App;
