@@ -16,7 +16,7 @@ export const CounterComparisonDemo = () => {
 
       <div className="space-y-6">
         {/* Score Display */}
-        <div className="p-8 bg-gradient-to-r from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20 rounded-xl text-center">
+        <div className="p-8 bg-linear-to-r from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20 rounded-xl text-center">
           <div className="text-6xl font-bold text-blue-600 dark:text-blue-400 mb-4">
             {score}
           </div>
